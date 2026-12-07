@@ -1,8 +1,102 @@
 {
  "author": "Vincent Liu",
  "orcid": "0009-0000-8718-222X",
- "updated": "2026-11-13",
+ "updated": "2026-12-06",
  "releases": [
+  {
+   "date": "2026-12-06",
+   "kind": "paper",
+   "series": null,
+   "title": "Alien Hodge Motives V: The Lefschetz Tide",
+   "doi": "10.5281/zenodo.24893228",
+   "published_on": {
+    "Zenodo": "https://doi.org/10.5281/zenodo.24893228",
+    "Hexagon": "https://hexagonmath.org/2612.00586",
+    "GitHub": "https://github.com/gai-mua/alien-hodge-motives-v"
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "paper",
+   "series": null,
+   "title": "Alien Hodge Motives IV: Spectral Transfer and the Hodge Standard Conjecture in Positive Characteristic",
+   "doi": "10.5281/zenodo.24789188",
+   "published_on": {
+    "Zenodo": "https://doi.org/10.5281/zenodo.24789188",
+    "Hexagon": "https://hexagonmath.org/2612.00362",
+    "GitHub": "https://github.com/gai-mua/alien-hodge-motives-iv"
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "paper",
+   "series": null,
+   "title": "Alien Hodge Motives III: Motivic Unification",
+   "doi": "10.5281/zenodo.24789184",
+   "published_on": {
+    "Zenodo": "https://doi.org/10.5281/zenodo.24789184",
+    "Hexagon": "https://hexagonmath.org/2612.00360",
+    "GitHub": "https://github.com/gai-mua/alien-hodge-motives-iii"
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "paper",
+   "series": null,
+   "title": "Alien Hodge Motives II: Unitarity, Temperedness and the Hodge-Type Standard Conjecture",
+   "doi": "10.5281/zenodo.24789180",
+   "published_on": {
+    "Zenodo": "https://doi.org/10.5281/zenodo.24789180",
+    "Hexagon": "https://hexagonmath.org/2612.00359",
+    "GitHub": "https://github.com/gai-mua/alien-hodge-motives-ii"
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "paper",
+   "series": null,
+   "title": "GAI-MUA Math: A Topos-Native Engine for Recursive Mathematical Discovery",
+   "doi": "10.5281/zenodo.24745118",
+   "published_on": {
+    "Zenodo": "https://doi.org/10.5281/zenodo.24745118",
+    "Hexagon": "https://hexagonmath.org/2612.00326",
+    "GitHub": "https://github.com/gai-mua/gai-mua-math-paper"
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "paper",
+   "series": null,
+   "title": "GAI-MUA: The Engineering Specification, version 1.0.0",
+   "doi": "10.5281/zenodo.24745109",
+   "published_on": {
+    "Zenodo": "https://doi.org/10.5281/zenodo.24745109",
+    "GitHub": "https://github.com/gai-mua/gai-mua-spec"
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "software",
+   "series": null,
+   "title": "GAI-MUA Math 1.0 (Topos-MoE)",
+   "doi": "10.5281/zenodo.24745089",
+   "published_on": {
+    "Zenodo": "https://doi.org/10.5281/zenodo.24745089",
+    "GitHub": "https://github.com/gai-mua/gai-mua-math"
+   }
+  },
+  {
+   "date": "2026-11-28",
+   "kind": "paper",
+   "series": null,
+   "title": "Alien Hodge Motives and Grothendieck's Standard Conjectures",
+   "doi": "10.5281/zenodo.24618111",
+   "published_on": {
+    "Zenodo": "https://doi.org/10.5281/zenodo.24618111",
+    "Hexagon": "https://hexagonmath.org/2611.01265",
+    "GitHub": "https://github.com/gai-mua/alien-hodge-motives"
+   }
+  },
   {
    "date": "2026-11-13",
    "kind": "software",

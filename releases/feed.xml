@@ -4,8 +4,72 @@
   <title>Vincent Liu · Releases</title>
   <link rel="self" href="https://alienmuse.space/releases/feed.xml"/>
   <link rel="alternate" href="https://alienmuse.space/releases/"/>
-  <updated>2026-11-13T00:00:00Z</updated>
+  <updated>2026-12-06T00:00:00Z</updated>
   <author><name>Vincent Liu</name><uri>https://alienmuse.space/about/</uri></author>
+  <entry>
+    <id>https://doi.org/10.5281/zenodo.24893228</id>
+    <title>Alien Hodge Motives V: The Lefschetz Tide</title>
+    <link rel="alternate" href="https://doi.org/10.5281/zenodo.24893228"/>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <category term="paper"/>
+    <summary>Paper · DOI 10.5281/zenodo.24893228</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.5281/zenodo.24789188</id>
+    <title>Alien Hodge Motives IV: Spectral Transfer and the Hodge Standard Conjecture in Positive Characteristic</title>
+    <link rel="alternate" href="https://doi.org/10.5281/zenodo.24789188"/>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <category term="paper"/>
+    <summary>Paper · DOI 10.5281/zenodo.24789188</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.5281/zenodo.24789184</id>
+    <title>Alien Hodge Motives III: Motivic Unification</title>
+    <link rel="alternate" href="https://doi.org/10.5281/zenodo.24789184"/>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <category term="paper"/>
+    <summary>Paper · DOI 10.5281/zenodo.24789184</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.5281/zenodo.24789180</id>
+    <title>Alien Hodge Motives II: Unitarity, Temperedness and the Hodge-Type Standard Conjecture</title>
+    <link rel="alternate" href="https://doi.org/10.5281/zenodo.24789180"/>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <category term="paper"/>
+    <summary>Paper · DOI 10.5281/zenodo.24789180</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.5281/zenodo.24745118</id>
+    <title>GAI-MUA Math: A Topos-Native Engine for Recursive Mathematical Discovery</title>
+    <link rel="alternate" href="https://doi.org/10.5281/zenodo.24745118"/>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <category term="paper"/>
+    <summary>Paper · DOI 10.5281/zenodo.24745118</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.5281/zenodo.24745109</id>
+    <title>GAI-MUA: The Engineering Specification, version 1.0.0</title>
+    <link rel="alternate" href="https://doi.org/10.5281/zenodo.24745109"/>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <category term="paper"/>
+    <summary>Paper · DOI 10.5281/zenodo.24745109</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.5281/zenodo.24745089</id>
+    <title>GAI-MUA Math 1.0 (Topos-MoE)</title>
+    <link rel="alternate" href="https://doi.org/10.5281/zenodo.24745089"/>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <category term="software"/>
+    <summary>Software · DOI 10.5281/zenodo.24745089</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.5281/zenodo.24618111</id>
+    <title>Alien Hodge Motives and Grothendieck&#x27;s Standard Conjectures</title>
+    <link rel="alternate" href="https://doi.org/10.5281/zenodo.24618111"/>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <category term="paper"/>
+    <summary>Paper · DOI 10.5281/zenodo.24618111</summary>
+  </entry>
   <entry>
     <id>https://alienmuse.space/works/software/#grothendieckian-universe</id>
     <title>Grothendieckian Universe</title>
