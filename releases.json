@@ -1,8 +1,20 @@
 {
  "author": "Vincent Liu",
  "orcid": "0009-0000-8718-222X",
- "updated": "2026-12-06",
+ "updated": "2026-12-09",
  "releases": [
+  {
+   "date": "2026-12-09",
+   "kind": "paper",
+   "series": null,
+   "title": "Arithmetic Polarization Conjecture",
+   "doi": "10.5281/zenodo.24996501",
+   "published_on": {
+    "Zenodo": "https://doi.org/10.5281/zenodo.24996501",
+    "Hexagon": "https://hexagonmath.org/2612.00920",
+    "GitHub": "https://github.com/gai-mua/arithmetic-polarization"
+   }
+  },
   {
    "date": "2026-12-06",
    "kind": "paper",

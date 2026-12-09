@@ -4,8 +4,16 @@
   <title>Vincent Liu · Releases</title>
   <link rel="self" href="https://alienmuse.space/releases/feed.xml"/>
   <link rel="alternate" href="https://alienmuse.space/releases/"/>
-  <updated>2026-12-06T00:00:00Z</updated>
+  <updated>2026-12-09T00:00:00Z</updated>
   <author><name>Vincent Liu</name><uri>https://alienmuse.space/about/</uri></author>
+  <entry>
+    <id>https://doi.org/10.5281/zenodo.24996501</id>
+    <title>Arithmetic Polarization Conjecture</title>
+    <link rel="alternate" href="https://doi.org/10.5281/zenodo.24996501"/>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <category term="paper"/>
+    <summary>Paper · DOI 10.5281/zenodo.24996501</summary>
+  </entry>
   <entry>
     <id>https://doi.org/10.5281/zenodo.24893228</id>
     <title>Alien Hodge Motives V: The Lefschetz Tide</title>
